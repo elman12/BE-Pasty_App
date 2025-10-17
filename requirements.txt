@@ -1,0 +1,7 @@
+Flask
+Flask-SQLAlchemy
+PyMySQL
+Werkzeug
+tflite-runtime
+Pillow
+numpy
